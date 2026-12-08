@@ -1,0 +1,126 @@
+.folio-canvas {
+  background-color: mix(@window_bg_color, @window_fg_color, 0.075);
+}
+.folio-palette {
+  background-color: @popover_bg_color;
+  color: @popover_fg_color;
+  border-radius: 99px;
+  padding: 5px 8px;
+  box-shadow: 0 2px 16px alpha(black, 0.30), 0 0 0 1px alpha(@window_fg_color, 0.10);
+}
+.folio-palette button {
+  min-width: 34px;
+  min-height: 34px;
+  padding: 0;
+  border-radius: 99px;
+}
+.folio-palette separator {
+  margin: 8px 4px;
+}
+.folio-thumb {
+  background-color: white;
+  box-shadow: 0 1px 5px alpha(black, 0.35);
+}
+.pane-inactive tabbar {
+  opacity: 0.72;
+}
+button.swatch {
+  min-width: 26px;
+  min-height: 26px;
+  padding: 0;
+  border-radius: 99px;
+  border: 2px solid alpha(@window_fg_color, 0.18);
+}
+button.swatch:checked, button.swatch.current {
+  border-color: @accent_bg_color;
+}
+.color-dot {
+  min-width: 18px;
+  min-height: 18px;
+  border-radius: 99px;
+  border: 2px solid alpha(@window_fg_color, 0.25);
+}
+
+.folio-palette button.swatch {
+  min-width: 24px;
+  min-height: 24px;
+  margin: 5px 3px;
+}
+
+.folio-editor {
+  background-color: @popover_bg_color;
+  color: @popover_fg_color;
+  border-radius: 14px;
+  padding: 12px;
+  box-shadow: 0 4px 22px alpha(black, 0.35), 0 0 0 1px alpha(@window_fg_color, 0.12);
+}
+
+.folio-vtoolbar {
+  background-color: @popover_bg_color;
+  color: @popover_fg_color;
+  border-radius: 16px;
+  padding: 6px;
+  box-shadow: 0 2px 16px alpha(black, 0.28), 0 0 0 1px alpha(@window_fg_color, 0.10);
+}
+.folio-vtoolbar button {
+  min-width: 36px;
+  min-height: 36px;
+  padding: 0;
+  border-radius: 10px;
+}
+.folio-vtoolbar button:checked {
+  background-color: alpha(@accent_bg_color, 0.22);
+  color: @accent_color;
+}
+.folio-vtoolbar separator {
+  margin: 4px 6px;
+}
+.folio-vtoolbar .color-dot {
+  min-width: 18px;
+  min-height: 18px;
+}
+
+.folio-avatar {
+  border-radius: 99px;
+  min-width: 34px;
+  min-height: 34px;
+  color: white;
+  font-weight: 700;
+}
+.folio-avatar.small { min-width: 26px; min-height: 26px; font-size: 0.85em; }
+.avatar-0 { background-color: #8b5cf6; }
+.avatar-1 { background-color: #ec4899; }
+.avatar-2 { background-color: #0ea5e9; }
+.avatar-3 { background-color: #14b8a6; }
+.avatar-4 { background-color: #f59e0b; }
+.avatar-5 { background-color: #ef4444; }
+.avatar-6 { background-color: #22c55e; }
+.avatar-7 { background-color: #6366f1; }
+
+.recent-card {
+  border-radius: 14px;
+  padding: 0;
+  transition: all 160ms ease;
+}
+.recent-card:hover {
+  background-color: alpha(@accent_bg_color, 0.14);
+  box-shadow: 0 0 0 1.5px alpha(@accent_bg_color, 0.55);
+}
+
+.tbl-cell {
+  min-width: 20px;
+  min-height: 20px;
+  padding: 0;
+  border-radius: 3px;
+  border: 1px solid alpha(@window_fg_color, 0.35);
+  background: transparent;
+}
+.tbl-cell.on {
+  background-color: alpha(@accent_bg_color, 0.55);
+  border-color: @accent_bg_color;
+}
+
+.signature-pad { background-color: white; border-radius: 6px; }
+
+.folio-selbar, .folio-annotbar { padding: 4px 8px; }
+.folio-selbar splitbutton > button, .folio-selbar splitbutton > menubutton > button { min-width: 30px; min-height: 34px; }

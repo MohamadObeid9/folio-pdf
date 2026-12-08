@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=Folio
+GenericName=PDF Viewer and Editor
+Comment=Smooth PDF viewing, annotating and page editing
+Exec=folio %F
+Icon=io.github.folio.Folio
+Terminal=false
+Categories=Office;Viewer;GTK;GNOME;
+MimeType=application/pdf;
+StartupNotify=true
